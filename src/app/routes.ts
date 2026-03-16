@@ -11,4 +11,6 @@ export const router = createBrowserRouter([
     path: "/dashboard",
     Component: MainPage,
   },
-]);
+], {
+  basename: "/Winfo_UI/",
+});
